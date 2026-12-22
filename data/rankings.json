@@ -2,7 +2,7 @@
   "season": 2026,
   "seasonWeek": 15,
   "teamCount": 138,
-  "generatedAt": "2026-12-19T15:25:10.097122+00:00",
+  "generatedAt": "2026-12-22T17:27:26.800791+00:00",
   "dataProvider": "CollegeFootballData.com",
   "model": {
     "name": "AP Poll Sucks Opponent-Adjusted Point Model",
@@ -25,8 +25,8 @@
   },
   "fpiComparison": {
     "matchedTeams": 138,
-    "spearmanRankCorrelation": 0.988,
-    "meanAbsoluteRankDifference": 4.75,
+    "spearmanRankCorrelation": 0.987,
+    "meanAbsoluteRankDifference": 4.84,
     "note": "Comparison is against CFBD's FPI endpoint for the same season; ties and missing teams may affect interpretation."
   },
   "rankings": [
@@ -42,7 +42,7 @@
       "scoringMarginPerGame": 29.154,
       "rating": 29.866,
       "priorRating": 14.7,
-      "fpiRating": 30.756,
+      "fpiRating": 30.711,
       "rank": 1,
       "fpiRank": 1,
       "rankDifferenceVsFPI": 0
@@ -59,7 +59,7 @@
       "scoringMarginPerGame": 17.417,
       "rating": 22.879,
       "priorRating": 13.364,
-      "fpiRating": 22.719,
+      "fpiRating": 22.002,
       "rank": 2,
       "fpiRank": 6,
       "rankDifferenceVsFPI": 4
@@ -76,7 +76,7 @@
       "scoringMarginPerGame": 26.083,
       "rating": 22.53,
       "priorRating": 12.455,
-      "fpiRating": 28.007,
+      "fpiRating": 28.0,
       "rank": 3,
       "fpiRank": 2,
       "rankDifferenceVsFPI": -1
@@ -93,7 +93,7 @@
       "scoringMarginPerGame": 16.583,
       "rating": 22.433,
       "priorRating": 9.48,
-      "fpiRating": 18.901,
+      "fpiRating": 18.637,
       "rank": 4,
       "fpiRank": 12,
       "rankDifferenceVsFPI": 8
@@ -110,10 +110,10 @@
       "scoringMarginPerGame": 12.231,
       "rating": 22.31,
       "priorRating": 13.88,
-      "fpiRating": 24.383,
+      "fpiRating": 24.847,
       "rank": 5,
-      "fpiRank": 4,
-      "rankDifferenceVsFPI": -1
+      "fpiRank": 3,
+      "rankDifferenceVsFPI": -2
     },
     {
       "team": "LSU",
@@ -127,10 +127,10 @@
       "scoringMarginPerGame": 14.583,
       "rating": 22.037,
       "priorRating": 11.513,
-      "fpiRating": 20.517,
+      "fpiRating": 20.443,
       "rank": 6,
-      "fpiRank": 9,
-      "rankDifferenceVsFPI": 3
+      "fpiRank": 8,
+      "rankDifferenceVsFPI": 2
     },
     {
       "team": "Utah",
@@ -144,7 +144,7 @@
       "scoringMarginPerGame": 18.385,
       "rating": 21.654,
       "priorRating": 1.051,
-      "fpiRating": 19.757,
+      "fpiRating": 20.006,
       "rank": 7,
       "fpiRank": 10,
       "rankDifferenceVsFPI": 3
@@ -161,7 +161,7 @@
       "scoringMarginPerGame": 21.692,
       "rating": 19.412,
       "priorRating": 9.482,
-      "fpiRating": 23.989,
+      "fpiRating": 23.602,
       "rank": 8,
       "fpiRank": 5,
       "rankDifferenceVsFPI": -3
@@ -178,7 +178,7 @@
       "scoringMarginPerGame": 25.923,
       "rating": 19.002,
       "priorRating": 0.393,
-      "fpiRating": 21.386,
+      "fpiRating": 21.325,
       "rank": 9,
       "fpiRank": 7,
       "rankDifferenceVsFPI": -2
@@ -195,7 +195,7 @@
       "scoringMarginPerGame": 10.75,
       "rating": 18.94,
       "priorRating": 9.472,
-      "fpiRating": 18.481,
+      "fpiRating": 18.462,
       "rank": 10,
       "fpiRank": 13,
       "rankDifferenceVsFPI": 3
@@ -212,10 +212,10 @@
       "scoringMarginPerGame": 17.25,
       "rating": 17.631,
       "priorRating": 12.954,
-      "fpiRating": 24.534,
+      "fpiRating": 24.554,
       "rank": 11,
-      "fpiRank": 3,
-      "rankDifferenceVsFPI": -8
+      "fpiRank": 4,
+      "rankDifferenceVsFPI": -7
     },
     {
       "team": "Texas Tech",
@@ -229,7 +229,7 @@
       "scoringMarginPerGame": 13.538,
       "rating": 17.305,
       "priorRating": 4.25,
-      "fpiRating": 17.724,
+      "fpiRating": 18.285,
       "rank": 12,
       "fpiRank": 14,
       "rankDifferenceVsFPI": 2
@@ -246,10 +246,10 @@
       "scoringMarginPerGame": 16.833,
       "rating": 16.897,
       "priorRating": 2.248,
-      "fpiRating": 17.264,
+      "fpiRating": 17.507,
       "rank": 13,
-      "fpiRank": 15,
-      "rankDifferenceVsFPI": 2
+      "fpiRank": 16,
+      "rankDifferenceVsFPI": 3
     },
     {
       "team": "Indiana",
@@ -263,10 +263,10 @@
       "scoringMarginPerGame": 17.538,
       "rating": 16.681,
       "priorRating": 2.804,
-      "fpiRating": 21.009,
+      "fpiRating": 20.246,
       "rank": 14,
-      "fpiRank": 8,
-      "rankDifferenceVsFPI": -6
+      "fpiRank": 9,
+      "rankDifferenceVsFPI": -5
     },
     {
       "team": "BYU",
@@ -280,10 +280,10 @@
       "scoringMarginPerGame": 13.0,
       "rating": 15.774,
       "priorRating": 0.772,
-      "fpiRating": 16.661,
+      "fpiRating": 17.596,
       "rank": 15,
-      "fpiRank": 16,
-      "rankDifferenceVsFPI": 1
+      "fpiRank": 15,
+      "rankDifferenceVsFPI": 0
     },
     {
       "team": "Oregon",
@@ -297,7 +297,7 @@
       "scoringMarginPerGame": 13.667,
       "rating": 15.041,
       "priorRating": 13.843,
-      "fpiRating": 19.754,
+      "fpiRating": 19.736,
       "rank": 16,
       "fpiRank": 11,
       "rankDifferenceVsFPI": -5
@@ -314,7 +314,7 @@
       "scoringMarginPerGame": 13.75,
       "rating": 14.936,
       "priorRating": 3.012,
-      "fpiRating": 15.17,
+      "fpiRating": 15.161,
       "rank": 17,
       "fpiRank": 18,
       "rankDifferenceVsFPI": 1
@@ -331,10 +331,10 @@
       "scoringMarginPerGame": 13.0,
       "rating": 14.465,
       "priorRating": 1.223,
-      "fpiRating": 13.073,
+      "fpiRating": 13.34,
       "rank": 18,
-      "fpiRank": 22,
-      "rankDifferenceVsFPI": 4
+      "fpiRank": 21,
+      "rankDifferenceVsFPI": 3
     },
     {
       "team": "Missouri",
@@ -348,7 +348,7 @@
       "scoringMarginPerGame": 6.25,
       "rating": 13.322,
       "priorRating": 6.044,
-      "fpiRating": 12.346,
+      "fpiRating": 12.357,
       "rank": 19,
       "fpiRank": 23,
       "rankDifferenceVsFPI": 4
@@ -365,10 +365,10 @@
       "scoringMarginPerGame": 5.25,
       "rating": 13.103,
       "priorRating": 6.922,
-      "fpiRating": 11.594,
+      "fpiRating": 11.506,
       "rank": 20,
-      "fpiRank": 25,
-      "rankDifferenceVsFPI": 5
+      "fpiRank": 26,
+      "rankDifferenceVsFPI": 6
     },
     {
       "team": "Florida",
@@ -382,10 +382,10 @@
       "scoringMarginPerGame": 6.167,
       "rating": 12.838,
       "priorRating": 9.709,
-      "fpiRating": 13.298,
+      "fpiRating": 13.188,
       "rank": 21,
-      "fpiRank": 21,
-      "rankDifferenceVsFPI": 0
+      "fpiRank": 22,
+      "rankDifferenceVsFPI": 1
     },
     {
       "team": "USC",
@@ -399,7 +399,7 @@
       "scoringMarginPerGame": 9.083,
       "rating": 12.513,
       "priorRating": 10.061,
-      "fpiRating": 15.925,
+      "fpiRating": 15.967,
       "rank": 22,
       "fpiRank": 17,
       "rankDifferenceVsFPI": -5
@@ -416,7 +416,7 @@
       "scoringMarginPerGame": 8.917,
       "rating": 12.328,
       "priorRating": 0.723,
-      "fpiRating": 12.207,
+      "fpiRating": 12.194,
       "rank": 23,
       "fpiRank": 24,
       "rankDifferenceVsFPI": 1
@@ -433,7 +433,7 @@
       "scoringMarginPerGame": 4.75,
       "rating": 12.177,
       "priorRating": 7.94,
-      "fpiRating": 14.868,
+      "fpiRating": 14.856,
       "rank": 24,
       "fpiRank": 19,
       "rankDifferenceVsFPI": -5
@@ -450,10 +450,10 @@
       "scoringMarginPerGame": 10.25,
       "rating": 11.708,
       "priorRating": 1.061,
-      "fpiRating": 11.452,
+      "fpiRating": 11.666,
       "rank": 25,
-      "fpiRank": 26,
-      "rankDifferenceVsFPI": 1
+      "fpiRank": 25,
+      "rankDifferenceVsFPI": 0
     },
     {
       "team": "UCLA",
@@ -467,7 +467,7 @@
       "scoringMarginPerGame": 10.462,
       "rating": 11.642,
       "priorRating": 4.541,
-      "fpiRating": 10.045,
+      "fpiRating": 10.002,
       "rank": 26,
       "fpiRank": 33,
       "rankDifferenceVsFPI": 7
@@ -484,7 +484,7 @@
       "scoringMarginPerGame": 11.083,
       "rating": 11.276,
       "priorRating": 5.117,
-      "fpiRating": 13.556,
+      "fpiRating": 13.516,
       "rank": 27,
       "fpiRank": 20,
       "rankDifferenceVsFPI": -7
@@ -501,10 +501,10 @@
       "scoringMarginPerGame": 8.333,
       "rating": 11.023,
       "priorRating": 2.273,
-      "fpiRating": 10.256,
+      "fpiRating": 10.454,
       "rank": 28,
-      "fpiRank": 32,
-      "rankDifferenceVsFPI": 4
+      "fpiRank": 31,
+      "rankDifferenceVsFPI": 3
     },
     {
       "team": "Wisconsin",
@@ -518,7 +518,7 @@
       "scoringMarginPerGame": 10.417,
       "rating": 10.945,
       "priorRating": 4.241,
-      "fpiRating": 10.919,
+      "fpiRating": 10.927,
       "rank": 29,
       "fpiRank": 29,
       "rankDifferenceVsFPI": 0
@@ -535,10 +535,10 @@
       "scoringMarginPerGame": 10.833,
       "rating": 10.848,
       "priorRating": 0.031,
-      "fpiRating": 11.209,
+      "fpiRating": 11.284,
       "rank": 30,
-      "fpiRank": 28,
-      "rankDifferenceVsFPI": -2
+      "fpiRank": 27,
+      "rankDifferenceVsFPI": -3
     },
     {
       "team": "Kentucky",
@@ -552,7 +552,7 @@
       "scoringMarginPerGame": 1.583,
       "rating": 10.586,
       "priorRating": 5.081,
-      "fpiRating": 9.642,
+      "fpiRating": 9.445,
       "rank": 31,
       "fpiRank": 34,
       "rankDifferenceVsFPI": 3
@@ -569,7 +569,7 @@
       "scoringMarginPerGame": 12.231,
       "rating": 10.089,
       "priorRating": -1.366,
-      "fpiRating": 9.017,
+      "fpiRating": 8.619,
       "rank": 32,
       "fpiRank": 37,
       "rankDifferenceVsFPI": 5
@@ -586,7 +586,7 @@
       "scoringMarginPerGame": 11.25,
       "rating": 8.352,
       "priorRating": -0.156,
-      "fpiRating": 10.627,
+      "fpiRating": 10.582,
       "rank": 33,
       "fpiRank": 30,
       "rankDifferenceVsFPI": -3
@@ -603,7 +603,7 @@
       "scoringMarginPerGame": 4.667,
       "rating": 8.147,
       "priorRating": 4.682,
-      "fpiRating": 9.341,
+      "fpiRating": 9.316,
       "rank": 34,
       "fpiRank": 35,
       "rankDifferenceVsFPI": 1
@@ -620,7 +620,7 @@
       "scoringMarginPerGame": 3.417,
       "rating": 8.116,
       "priorRating": 8.459,
-      "fpiRating": 9.186,
+      "fpiRating": 9.081,
       "rank": 35,
       "fpiRank": 36,
       "rankDifferenceVsFPI": 1
@@ -637,7 +637,7 @@
       "scoringMarginPerGame": 4.083,
       "rating": 8.01,
       "priorRating": 4.25,
-      "fpiRating": 8.4,
+      "fpiRating": 8.518,
       "rank": 36,
       "fpiRank": 38,
       "rankDifferenceVsFPI": 2
@@ -654,10 +654,10 @@
       "scoringMarginPerGame": 1.75,
       "rating": 7.648,
       "priorRating": 11.568,
-      "fpiRating": 10.4,
+      "fpiRating": 10.326,
       "rank": 37,
-      "fpiRank": 31,
-      "rankDifferenceVsFPI": -6
+      "fpiRank": 32,
+      "rankDifferenceVsFPI": -5
     },
     {
       "team": "Penn State",
@@ -671,10 +671,10 @@
       "scoringMarginPerGame": 9.5,
       "rating": 7.173,
       "priorRating": 4.522,
-      "fpiRating": 11.247,
+      "fpiRating": 11.242,
       "rank": 38,
-      "fpiRank": 27,
-      "rankDifferenceVsFPI": -11
+      "fpiRank": 28,
+      "rankDifferenceVsFPI": -10
     },
     {
       "team": "Liberty",
@@ -688,10 +688,10 @@
       "scoringMarginPerGame": 18.0,
       "rating": 6.769,
       "priorRating": -1.713,
-      "fpiRating": 3.606,
+      "fpiRating": 3.639,
       "rank": 39,
-      "fpiRank": 50,
-      "rankDifferenceVsFPI": 11
+      "fpiRank": 52,
+      "rankDifferenceVsFPI": 13
     },
     {
       "team": "New Mexico",
@@ -705,7 +705,7 @@
       "scoringMarginPerGame": 18.615,
       "rating": 6.416,
       "priorRating": -4.601,
-      "fpiRating": 6.135,
+      "fpiRating": 6.188,
       "rank": 40,
       "fpiRank": 43,
       "rankDifferenceVsFPI": 3
@@ -722,7 +722,7 @@
       "scoringMarginPerGame": -8.0,
       "rating": 5.91,
       "priorRating": 3.257,
-      "fpiRating": 2.412,
+      "fpiRating": 2.373,
       "rank": 41,
       "fpiRank": 58,
       "rankDifferenceVsFPI": 17
@@ -739,7 +739,7 @@
       "scoringMarginPerGame": 5.083,
       "rating": 5.802,
       "priorRating": 0.554,
-      "fpiRating": 6.901,
+      "fpiRating": 7.059,
       "rank": 42,
       "fpiRank": 40,
       "rankDifferenceVsFPI": -2
@@ -756,7 +756,7 @@
       "scoringMarginPerGame": 3.333,
       "rating": 5.714,
       "priorRating": 2.606,
-      "fpiRating": 6.263,
+      "fpiRating": 6.462,
       "rank": 43,
       "fpiRank": 42,
       "rankDifferenceVsFPI": -1
@@ -773,10 +773,10 @@
       "scoringMarginPerGame": 7.833,
       "rating": 5.694,
       "priorRating": -2.091,
-      "fpiRating": 3.515,
+      "fpiRating": 3.646,
       "rank": 44,
-      "fpiRank": 52,
-      "rankDifferenceVsFPI": 8
+      "fpiRank": 51,
+      "rankDifferenceVsFPI": 7
     },
     {
       "team": "Oregon State",
@@ -790,10 +790,10 @@
       "scoringMarginPerGame": 10.833,
       "rating": 5.594,
       "priorRating": -1.605,
-      "fpiRating": 3.534,
+      "fpiRating": 3.823,
       "rank": 45,
-      "fpiRank": 51,
-      "rankDifferenceVsFPI": 6
+      "fpiRank": 49,
+      "rankDifferenceVsFPI": 4
     },
     {
       "team": "Georgia Southern",
@@ -807,10 +807,10 @@
       "scoringMarginPerGame": 13.769,
       "rating": 5.23,
       "priorRating": -1.676,
-      "fpiRating": 3.816,
+      "fpiRating": 3.793,
       "rank": 46,
-      "fpiRank": 49,
-      "rankDifferenceVsFPI": 3
+      "fpiRank": 50,
+      "rankDifferenceVsFPI": 4
     },
     {
       "team": "Virginia",
@@ -824,7 +824,7 @@
       "scoringMarginPerGame": 7.917,
       "rating": 5.171,
       "priorRating": 1.249,
-      "fpiRating": 6.547,
+      "fpiRating": 6.565,
       "rank": 47,
       "fpiRank": 41,
       "rankDifferenceVsFPI": -6
@@ -841,7 +841,7 @@
       "scoringMarginPerGame": 1.5,
       "rating": 4.955,
       "priorRating": -0.109,
-      "fpiRating": 3.407,
+      "fpiRating": 3.634,
       "rank": 48,
       "fpiRank": 53,
       "rankDifferenceVsFPI": 5
@@ -858,10 +858,10 @@
       "scoringMarginPerGame": 0.833,
       "rating": 4.765,
       "priorRating": 1.419,
-      "fpiRating": 5.91,
+      "fpiRating": 5.903,
       "rank": 49,
-      "fpiRank": 46,
-      "rankDifferenceVsFPI": -3
+      "fpiRank": 45,
+      "rankDifferenceVsFPI": -4
     },
     {
       "team": "SMU",
@@ -875,7 +875,7 @@
       "scoringMarginPerGame": 5.25,
       "rating": 4.483,
       "priorRating": 4.1,
-      "fpiRating": 7.351,
+      "fpiRating": 7.35,
       "rank": 50,
       "fpiRank": 39,
       "rankDifferenceVsFPI": -11
@@ -892,10 +892,10 @@
       "scoringMarginPerGame": 1.5,
       "rating": 4.038,
       "priorRating": 8.459,
-      "fpiRating": 5.917,
+      "fpiRating": 5.885,
       "rank": 51,
-      "fpiRank": 45,
-      "rankDifferenceVsFPI": -6
+      "fpiRank": 46,
+      "rankDifferenceVsFPI": -5
     },
     {
       "team": "James Madison",
@@ -909,7 +909,7 @@
       "scoringMarginPerGame": 20.417,
       "rating": 3.875,
       "priorRating": -3.709,
-      "fpiRating": 5.03,
+      "fpiRating": 5.126,
       "rank": 52,
       "fpiRank": 47,
       "rankDifferenceVsFPI": -5
@@ -926,10 +926,10 @@
       "scoringMarginPerGame": -4.333,
       "rating": 3.343,
       "priorRating": 5.874,
-      "fpiRating": 3.125,
+      "fpiRating": 3.063,
       "rank": 53,
-      "fpiRank": 54,
-      "rankDifferenceVsFPI": 1
+      "fpiRank": 55,
+      "rankDifferenceVsFPI": 2
     },
     {
       "team": "UCF",
@@ -943,7 +943,7 @@
       "scoringMarginPerGame": 3.0,
       "rating": 2.923,
       "priorRating": 0.006,
-      "fpiRating": 2.637,
+      "fpiRating": 2.801,
       "rank": 54,
       "fpiRank": 56,
       "rankDifferenceVsFPI": 2
@@ -960,10 +960,10 @@
       "scoringMarginPerGame": 12.615,
       "rating": 2.529,
       "priorRating": -6.932,
-      "fpiRating": -0.021,
+      "fpiRating": 0.049,
       "rank": 55,
-      "fpiRank": 69,
-      "rankDifferenceVsFPI": 14
+      "fpiRank": 68,
+      "rankDifferenceVsFPI": 13
     },
     {
       "team": "North Texas",
@@ -977,10 +977,10 @@
       "scoringMarginPerGame": 8.846,
       "rating": 2.381,
       "priorRating": -3.099,
-      "fpiRating": 1.214,
+      "fpiRating": 0.786,
       "rank": 56,
-      "fpiRank": 61,
-      "rankDifferenceVsFPI": 5
+      "fpiRank": 66,
+      "rankDifferenceVsFPI": 10
     },
     {
       "team": "Vanderbilt",
@@ -994,10 +994,10 @@
       "scoringMarginPerGame": -7.833,
       "rating": 2.129,
       "priorRating": 2.455,
-      "fpiRating": 1.636,
+      "fpiRating": 1.513,
       "rank": 57,
-      "fpiRank": 59,
-      "rankDifferenceVsFPI": 2
+      "fpiRank": 60,
+      "rankDifferenceVsFPI": 3
     },
     {
       "team": "Michigan",
@@ -1011,7 +1011,7 @@
       "scoringMarginPerGame": -3.083,
       "rating": 2.032,
       "priorRating": 9.663,
-      "fpiRating": 6.114,
+      "fpiRating": 6.067,
       "rank": 58,
       "fpiRank": 44,
       "rankDifferenceVsFPI": -14
@@ -1028,7 +1028,7 @@
       "scoringMarginPerGame": -0.583,
       "rating": 1.925,
       "priorRating": 5.682,
-      "fpiRating": 4.209,
+      "fpiRating": 4.187,
       "rank": 59,
       "fpiRank": 48,
       "rankDifferenceVsFPI": -11
@@ -1045,10 +1045,10 @@
       "scoringMarginPerGame": -0.083,
       "rating": 1.699,
       "priorRating": 2.216,
-      "fpiRating": 2.974,
+      "fpiRating": 3.148,
       "rank": 60,
-      "fpiRank": 55,
-      "rankDifferenceVsFPI": -5
+      "fpiRank": 54,
+      "rankDifferenceVsFPI": -6
     },
     {
       "team": "Tulsa",
@@ -1062,10 +1062,10 @@
       "scoringMarginPerGame": 11.0,
       "rating": 1.684,
       "priorRating": -2.179,
-      "fpiRating": -0.077,
+      "fpiRating": -0.618,
       "rank": 61,
-      "fpiRank": 70,
-      "rankDifferenceVsFPI": 9
+      "fpiRank": 73,
+      "rankDifferenceVsFPI": 12
     },
     {
       "team": "West Virginia",
@@ -1079,10 +1079,10 @@
       "scoringMarginPerGame": -2.167,
       "rating": 0.907,
       "priorRating": 1.578,
-      "fpiRating": 1.03,
+      "fpiRating": 1.234,
       "rank": 62,
-      "fpiRank": 64,
-      "rankDifferenceVsFPI": 2
+      "fpiRank": 62,
+      "rankDifferenceVsFPI": 0
     },
     {
       "team": "UTSA",
@@ -1096,10 +1096,10 @@
       "scoringMarginPerGame": 4.385,
       "rating": 0.806,
       "priorRating": -0.717,
-      "fpiRating": -1.366,
+      "fpiRating": -1.621,
       "rank": 63,
-      "fpiRank": 75,
-      "rankDifferenceVsFPI": 12
+      "fpiRank": 78,
+      "rankDifferenceVsFPI": 15
     },
     {
       "team": "Memphis",
@@ -1113,10 +1113,10 @@
       "scoringMarginPerGame": 10.75,
       "rating": 0.605,
       "priorRating": -0.075,
-      "fpiRating": 1.031,
+      "fpiRating": 0.9,
       "rank": 64,
-      "fpiRank": 63,
-      "rankDifferenceVsFPI": -1
+      "fpiRank": 65,
+      "rankDifferenceVsFPI": 1
     },
     {
       "team": "Colorado",
@@ -1130,10 +1130,10 @@
       "scoringMarginPerGame": -4.583,
       "rating": 0.506,
       "priorRating": 2.642,
-      "fpiRating": 1.059,
+      "fpiRating": 1.244,
       "rank": 65,
-      "fpiRank": 62,
-      "rankDifferenceVsFPI": -3
+      "fpiRank": 61,
+      "rankDifferenceVsFPI": -4
     },
     {
       "team": "Louisiana Tech",
@@ -1147,7 +1147,7 @@
       "scoringMarginPerGame": 10.231,
       "rating": 0.32,
       "priorRating": -5.716,
-      "fpiRating": -1.406,
+      "fpiRating": -1.527,
       "rank": 66,
       "fpiRank": 76,
       "rankDifferenceVsFPI": 10
@@ -1164,10 +1164,10 @@
       "scoringMarginPerGame": -8.833,
       "rating": 0.085,
       "priorRating": 1.167,
-      "fpiRating": -1.102,
+      "fpiRating": -1.149,
       "rank": 67,
-      "fpiRank": 73,
-      "rankDifferenceVsFPI": 6
+      "fpiRank": 75,
+      "rankDifferenceVsFPI": 8
     },
     {
       "team": "Cincinnati",
@@ -1181,10 +1181,10 @@
       "scoringMarginPerGame": -1.75,
       "rating": 0.044,
       "priorRating": -1.672,
-      "fpiRating": 1.483,
+      "fpiRating": 2.364,
       "rank": 68,
-      "fpiRank": 60,
-      "rankDifferenceVsFPI": -8
+      "fpiRank": 59,
+      "rankDifferenceVsFPI": -9
     },
     {
       "team": "Michigan State",
@@ -1198,7 +1198,7 @@
       "scoringMarginPerGame": -6.583,
       "rating": -0.07,
       "priorRating": 0.577,
-      "fpiRating": 0.22,
+      "fpiRating": 0.206,
       "rank": 69,
       "fpiRank": 67,
       "rankDifferenceVsFPI": -2
@@ -1215,10 +1215,10 @@
       "scoringMarginPerGame": 2.75,
       "rating": -0.7,
       "priorRating": -2.759,
-      "fpiRating": -1.677,
+      "fpiRating": -0.236,
       "rank": 70,
-      "fpiRank": 78,
-      "rankDifferenceVsFPI": 8
+      "fpiRank": 72,
+      "rankDifferenceVsFPI": 2
     },
     {
       "team": "Pittsburgh",
@@ -1232,7 +1232,7 @@
       "scoringMarginPerGame": 3.917,
       "rating": -1.075,
       "priorRating": 0.134,
-      "fpiRating": 2.419,
+      "fpiRating": 2.423,
       "rank": 71,
       "fpiRank": 57,
       "rankDifferenceVsFPI": -14
@@ -1249,10 +1249,10 @@
       "scoringMarginPerGame": 6.417,
       "rating": -1.11,
       "priorRating": -3.485,
-      "fpiRating": -4.625,
+      "fpiRating": -6.455,
       "rank": 72,
-      "fpiRank": 87,
-      "rankDifferenceVsFPI": 15
+      "fpiRank": 95,
+      "rankDifferenceVsFPI": 23
     },
     {
       "team": "Kansas State",
@@ -1266,10 +1266,10 @@
       "scoringMarginPerGame": 0.5,
       "rating": -1.158,
       "priorRating": 2.068,
-      "fpiRating": 0.803,
+      "fpiRating": 0.962,
       "rank": 73,
-      "fpiRank": 66,
-      "rankDifferenceVsFPI": -7
+      "fpiRank": 63,
+      "rankDifferenceVsFPI": -10
     },
     {
       "team": "Air Force",
@@ -1283,7 +1283,7 @@
       "scoringMarginPerGame": 9.333,
       "rating": -1.329,
       "priorRating": -17.713,
-      "fpiRating": -1.124,
+      "fpiRating": -1.005,
       "rank": 74,
       "fpiRank": 74,
       "rankDifferenceVsFPI": 0
@@ -1300,10 +1300,10 @@
       "scoringMarginPerGame": -2.0,
       "rating": -1.409,
       "priorRating": 2.517,
-      "fpiRating": 0.033,
+      "fpiRating": -0.025,
       "rank": 75,
-      "fpiRank": 68,
-      "rankDifferenceVsFPI": -7
+      "fpiRank": 70,
+      "rankDifferenceVsFPI": -5
     },
     {
       "team": "Utah State",
@@ -1317,10 +1317,10 @@
       "scoringMarginPerGame": -4.25,
       "rating": -1.655,
       "priorRating": -5.674,
-      "fpiRating": -4.649,
+      "fpiRating": -4.486,
       "rank": 76,
-      "fpiRank": 88,
-      "rankDifferenceVsFPI": 12
+      "fpiRank": 85,
+      "rankDifferenceVsFPI": 9
     },
     {
       "team": "Syracuse",
@@ -1334,10 +1334,10 @@
       "scoringMarginPerGame": -0.75,
       "rating": -1.934,
       "priorRating": 3.262,
-      "fpiRating": -0.115,
+      "fpiRating": 0.008,
       "rank": 77,
-      "fpiRank": 71,
-      "rankDifferenceVsFPI": -6
+      "fpiRank": 69,
+      "rankDifferenceVsFPI": -8
     },
     {
       "team": "Maryland",
@@ -1351,7 +1351,7 @@
       "scoringMarginPerGame": -3.75,
       "rating": -1.936,
       "priorRating": 2.111,
-      "fpiRating": -1.634,
+      "fpiRating": -1.536,
       "rank": 78,
       "fpiRank": 77,
       "rankDifferenceVsFPI": -1
@@ -1368,10 +1368,10 @@
       "scoringMarginPerGame": 9.167,
       "rating": -2.165,
       "priorRating": -3.593,
-      "fpiRating": -3.438,
+      "fpiRating": -3.62,
       "rank": 79,
-      "fpiRank": 82,
-      "rankDifferenceVsFPI": 3
+      "fpiRank": 83,
+      "rankDifferenceVsFPI": 4
     },
     {
       "team": "Stanford",
@@ -1385,10 +1385,10 @@
       "scoringMarginPerGame": -9.833,
       "rating": -2.72,
       "priorRating": 1.498,
-      "fpiRating": -5.072,
+      "fpiRating": -5.111,
       "rank": 80,
-      "fpiRank": 92,
-      "rankDifferenceVsFPI": 12
+      "fpiRank": 90,
+      "rankDifferenceVsFPI": 10
     },
     {
       "team": "UConn",
@@ -1402,10 +1402,10 @@
       "scoringMarginPerGame": 7.917,
       "rating": -2.753,
       "priorRating": -0.862,
-      "fpiRating": -3.782,
+      "fpiRating": -2.161,
       "rank": 81,
-      "fpiRank": 83,
-      "rankDifferenceVsFPI": 2
+      "fpiRank": 79,
+      "rankDifferenceVsFPI": -2
     },
     {
       "team": "NC State",
@@ -1419,10 +1419,10 @@
       "scoringMarginPerGame": -0.167,
       "rating": -2.886,
       "priorRating": 3.773,
-      "fpiRating": -0.204,
+      "fpiRating": -0.217,
       "rank": 82,
-      "fpiRank": 72,
-      "rankDifferenceVsFPI": -10
+      "fpiRank": 71,
+      "rankDifferenceVsFPI": -11
     },
     {
       "team": "Army",
@@ -1436,10 +1436,10 @@
       "scoringMarginPerGame": 6.583,
       "rating": -2.955,
       "priorRating": -16.318,
-      "fpiRating": -3.054,
+      "fpiRating": -2.707,
       "rank": 83,
-      "fpiRank": 79,
-      "rankDifferenceVsFPI": -4
+      "fpiRank": 80,
+      "rankDifferenceVsFPI": -3
     },
     {
       "team": "Virginia Tech",
@@ -1453,10 +1453,10 @@
       "scoringMarginPerGame": 3.583,
       "rating": -3.094,
       "priorRating": 4.304,
-      "fpiRating": 0.93,
+      "fpiRating": 0.907,
       "rank": 84,
-      "fpiRank": 65,
-      "rankDifferenceVsFPI": -19
+      "fpiRank": 64,
+      "rankDifferenceVsFPI": -20
     },
     {
       "team": "Jacksonville State",
@@ -1470,7 +1470,7 @@
       "scoringMarginPerGame": 7.769,
       "rating": -3.148,
       "priorRating": -3.066,
-      "fpiRating": -4.085,
+      "fpiRating": -4.057,
       "rank": 85,
       "fpiRank": 84,
       "rankDifferenceVsFPI": -1
@@ -1487,7 +1487,7 @@
       "scoringMarginPerGame": 11.231,
       "rating": -3.565,
       "priorRating": -5.13,
-      "fpiRating": -3.266,
+      "fpiRating": -3.216,
       "rank": 86,
       "fpiRank": 81,
       "rankDifferenceVsFPI": -5
@@ -1504,10 +1504,10 @@
       "scoringMarginPerGame": 2.5,
       "rating": -3.649,
       "priorRating": 1.065,
-      "fpiRating": -3.253,
+      "fpiRating": -3.244,
       "rank": 87,
-      "fpiRank": 80,
-      "rankDifferenceVsFPI": -7
+      "fpiRank": 82,
+      "rankDifferenceVsFPI": -5
     },
     {
       "team": "Western Michigan",
@@ -1521,7 +1521,7 @@
       "scoringMarginPerGame": 7.833,
       "rating": -4.018,
       "priorRating": -4.423,
-      "fpiRating": -4.543,
+      "fpiRating": -4.54,
       "rank": 88,
       "fpiRank": 86,
       "rankDifferenceVsFPI": -2
@@ -1538,10 +1538,10 @@
       "scoringMarginPerGame": -8.5,
       "rating": -4.183,
       "priorRating": -0.532,
-      "fpiRating": -4.882,
+      "fpiRating": -4.852,
       "rank": 89,
-      "fpiRank": 91,
-      "rankDifferenceVsFPI": 2
+      "fpiRank": 88,
+      "rankDifferenceVsFPI": -1
     },
     {
       "team": "Navy",
@@ -1555,10 +1555,10 @@
       "scoringMarginPerGame": -0.667,
       "rating": -4.36,
       "priorRating": -18.0,
-      "fpiRating": -4.322,
+      "fpiRating": -5.192,
       "rank": 90,
-      "fpiRank": 85,
-      "rankDifferenceVsFPI": -5
+      "fpiRank": 91,
+      "rankDifferenceVsFPI": 1
     },
     {
       "team": "South Florida",
@@ -1572,10 +1572,10 @@
       "scoringMarginPerGame": 6.25,
       "rating": -5.179,
       "priorRating": 1.41,
-      "fpiRating": -4.868,
+      "fpiRating": -5.049,
       "rank": 91,
-      "fpiRank": 90,
-      "rankDifferenceVsFPI": -1
+      "fpiRank": 89,
+      "rankDifferenceVsFPI": -2
     },
     {
       "team": "San Diego State",
@@ -1589,10 +1589,10 @@
       "scoringMarginPerGame": -5.308,
       "rating": -5.225,
       "priorRating": -2.782,
-      "fpiRating": -6.259,
+      "fpiRating": -6.127,
       "rank": 92,
-      "fpiRank": 95,
-      "rankDifferenceVsFPI": 3
+      "fpiRank": 94,
+      "rankDifferenceVsFPI": 2
     },
     {
       "team": "Georgia Tech",
@@ -1606,10 +1606,10 @@
       "scoringMarginPerGame": -12.083,
       "rating": -5.288,
       "priorRating": 3.53,
-      "fpiRating": -4.72,
+      "fpiRating": -4.756,
       "rank": 93,
-      "fpiRank": 89,
-      "rankDifferenceVsFPI": -4
+      "fpiRank": 87,
+      "rankDifferenceVsFPI": -6
     },
     {
       "team": "Buffalo",
@@ -1623,10 +1623,10 @@
       "scoringMarginPerGame": 2.154,
       "rating": -5.758,
       "priorRating": -5.438,
-      "fpiRating": -10.345,
+      "fpiRating": -10.197,
       "rank": 94,
-      "fpiRank": 106,
-      "rankDifferenceVsFPI": 12
+      "fpiRank": 105,
+      "rankDifferenceVsFPI": 11
     },
     {
       "team": "Nevada",
@@ -1640,7 +1640,7 @@
       "scoringMarginPerGame": -1.333,
       "rating": -6.853,
       "priorRating": -5.408,
-      "fpiRating": -9.177,
+      "fpiRating": -9.108,
       "rank": 95,
       "fpiRank": 100,
       "rankDifferenceVsFPI": 5
@@ -1657,7 +1657,7 @@
       "scoringMarginPerGame": 4.5,
       "rating": -7.151,
       "priorRating": -4.351,
-      "fpiRating": -8.955,
+      "fpiRating": -8.948,
       "rank": 96,
       "fpiRank": 99,
       "rankDifferenceVsFPI": 3
@@ -1674,7 +1674,7 @@
       "scoringMarginPerGame": 3.75,
       "rating": -7.445,
       "priorRating": -2.244,
-      "fpiRating": -8.014,
+      "fpiRating": -7.823,
       "rank": 97,
       "fpiRank": 98,
       "rankDifferenceVsFPI": 1
@@ -1691,7 +1691,7 @@
       "scoringMarginPerGame": 1.417,
       "rating": -7.484,
       "priorRating": -8.355,
-      "fpiRating": -9.251,
+      "fpiRating": -9.227,
       "rank": 98,
       "fpiRank": 101,
       "rankDifferenceVsFPI": 3
@@ -1708,10 +1708,10 @@
       "scoringMarginPerGame": -7.833,
       "rating": -7.575,
       "priorRating": 1.642,
-      "fpiRating": -5.155,
+      "fpiRating": -5.197,
       "rank": 99,
-      "fpiRank": 93,
-      "rankDifferenceVsFPI": -6
+      "fpiRank": 92,
+      "rankDifferenceVsFPI": -7
     },
     {
       "team": "Washington State",
@@ -1725,10 +1725,10 @@
       "scoringMarginPerGame": -2.667,
       "rating": -8.008,
       "priorRating": -1.849,
-      "fpiRating": -5.896,
+      "fpiRating": -5.717,
       "rank": 100,
-      "fpiRank": 94,
-      "rankDifferenceVsFPI": -6
+      "fpiRank": 93,
+      "rankDifferenceVsFPI": -7
     },
     {
       "team": "UAB",
@@ -1742,7 +1742,7 @@
       "scoringMarginPerGame": -0.75,
       "rating": -8.088,
       "priorRating": -2.917,
-      "fpiRating": -11.665,
+      "fpiRating": -11.861,
       "rank": 101,
       "fpiRank": 110,
       "rankDifferenceVsFPI": 9
@@ -1759,10 +1759,10 @@
       "scoringMarginPerGame": 0.0,
       "rating": -8.223,
       "priorRating": -6.369,
-      "fpiRating": -11.121,
+      "fpiRating": -10.955,
       "rank": 102,
-      "fpiRank": 107,
-      "rankDifferenceVsFPI": 5
+      "fpiRank": 106,
+      "rankDifferenceVsFPI": 4
     },
     {
       "team": "Tulane",
@@ -1776,7 +1776,7 @@
       "scoringMarginPerGame": -6.333,
       "rating": -8.536,
       "priorRating": -0.305,
-      "fpiRating": -9.312,
+      "fpiRating": -9.518,
       "rank": 103,
       "fpiRank": 102,
       "rankDifferenceVsFPI": -1
@@ -1793,10 +1793,10 @@
       "scoringMarginPerGame": 2.25,
       "rating": -8.538,
       "priorRating": -4.371,
-      "fpiRating": -9.425,
+      "fpiRating": -10.979,
       "rank": 104,
-      "fpiRank": 103,
-      "rankDifferenceVsFPI": -1
+      "fpiRank": 107,
+      "rankDifferenceVsFPI": 3
     },
     {
       "team": "Kennesaw State",
@@ -1810,10 +1810,10 @@
       "scoringMarginPerGame": 1.417,
       "rating": -8.542,
       "priorRating": -7.496,
-      "fpiRating": -10.153,
+      "fpiRating": -9.763,
       "rank": 105,
-      "fpiRank": 105,
-      "rankDifferenceVsFPI": 0
+      "fpiRank": 103,
+      "rankDifferenceVsFPI": -2
     },
     {
       "team": "Central Michigan",
@@ -1827,7 +1827,7 @@
       "scoringMarginPerGame": -2.25,
       "rating": -9.375,
       "priorRating": -5.85,
-      "fpiRating": -13.273,
+      "fpiRating": -13.249,
       "rank": 106,
       "fpiRank": 114,
       "rankDifferenceVsFPI": 8
@@ -1844,7 +1844,7 @@
       "scoringMarginPerGame": -9.0,
       "rating": -9.64,
       "priorRating": 3.542,
-      "fpiRating": -6.838,
+      "fpiRating": -6.84,
       "rank": 107,
       "fpiRank": 97,
       "rankDifferenceVsFPI": -10
@@ -1861,7 +1861,7 @@
       "scoringMarginPerGame": 4.75,
       "rating": -9.86,
       "priorRating": -6.611,
-      "fpiRating": -9.732,
+      "fpiRating": -9.803,
       "rank": 108,
       "fpiRank": 104,
       "rankDifferenceVsFPI": -4
@@ -1878,7 +1878,7 @@
       "scoringMarginPerGame": -1.583,
       "rating": -9.87,
       "priorRating": -2.137,
-      "fpiRating": -6.386,
+      "fpiRating": -6.613,
       "rank": 109,
       "fpiRank": 96,
       "rankDifferenceVsFPI": -13
@@ -1895,7 +1895,7 @@
       "scoringMarginPerGame": -1.333,
       "rating": -9.998,
       "priorRating": -2.856,
-      "fpiRating": -13.285,
+      "fpiRating": -13.377,
       "rank": 110,
       "fpiRank": 115,
       "rankDifferenceVsFPI": 5
@@ -1912,7 +1912,7 @@
       "scoringMarginPerGame": -2.083,
       "rating": -10.09,
       "priorRating": -4.454,
-      "fpiRating": -14.232,
+      "fpiRating": -14.197,
       "rank": 111,
       "fpiRank": 116,
       "rankDifferenceVsFPI": 5
@@ -1929,10 +1929,10 @@
       "scoringMarginPerGame": -3.154,
       "rating": -10.107,
       "priorRating": -4.554,
-      "fpiRating": -12.705,
+      "fpiRating": -12.562,
       "rank": 112,
-      "fpiRank": 113,
-      "rankDifferenceVsFPI": 1
+      "fpiRank": 112,
+      "rankDifferenceVsFPI": 0
     },
     {
       "team": "Coastal Carolina",
@@ -1946,7 +1946,7 @@
       "scoringMarginPerGame": -5.25,
       "rating": -11.644,
       "priorRating": -4.345,
-      "fpiRating": -14.694,
+      "fpiRating": -14.711,
       "rank": 113,
       "fpiRank": 117,
       "rankDifferenceVsFPI": 4
@@ -1963,7 +1963,7 @@
       "scoringMarginPerGame": 1.25,
       "rating": -12.117,
       "priorRating": -2.233,
-      "fpiRating": -11.385,
+      "fpiRating": -11.552,
       "rank": 114,
       "fpiRank": 108,
       "rankDifferenceVsFPI": -6
@@ -1980,7 +1980,7 @@
       "scoringMarginPerGame": -14.583,
       "rating": -12.513,
       "priorRating": -1.405,
-      "fpiRating": -15.479,
+      "fpiRating": -15.332,
       "rank": 115,
       "fpiRank": 123,
       "rankDifferenceVsFPI": 8
@@ -1997,10 +1997,10 @@
       "scoringMarginPerGame": -2.333,
       "rating": -12.569,
       "priorRating": -2.915,
-      "fpiRating": -12.539,
+      "fpiRating": -12.669,
       "rank": 116,
-      "fpiRank": 112,
-      "rankDifferenceVsFPI": -4
+      "fpiRank": 113,
+      "rankDifferenceVsFPI": -3
     },
     {
       "team": "Hawai'i",
@@ -2014,7 +2014,7 @@
       "scoringMarginPerGame": -3.333,
       "rating": -12.858,
       "priorRating": -5.105,
-      "fpiRating": -11.638,
+      "fpiRating": -11.576,
       "rank": 117,
       "fpiRank": 109,
       "rankDifferenceVsFPI": -8
@@ -2031,7 +2031,7 @@
       "scoringMarginPerGame": -4.75,
       "rating": -12.917,
       "priorRating": -1.814,
-      "fpiRating": -11.885,
+      "fpiRating": -11.881,
       "rank": 118,
       "fpiRank": 111,
       "rankDifferenceVsFPI": -7
@@ -2048,10 +2048,10 @@
       "scoringMarginPerGame": -6.583,
       "rating": -13.017,
       "priorRating": -3.426,
-      "fpiRating": -15.0,
+      "fpiRating": -15.132,
       "rank": 119,
-      "fpiRank": 119,
-      "rankDifferenceVsFPI": 0
+      "fpiRank": 120,
+      "rankDifferenceVsFPI": 1
     },
     {
       "team": "Rice",
@@ -2065,7 +2065,7 @@
       "scoringMarginPerGame": -11.0,
       "rating": -13.457,
       "priorRating": -3.639,
-      "fpiRating": -15.132,
+      "fpiRating": -15.256,
       "rank": 120,
       "fpiRank": 122,
       "rankDifferenceVsFPI": 2
@@ -2082,10 +2082,10 @@
       "scoringMarginPerGame": -9.417,
       "rating": -14.049,
       "priorRating": -2.681,
-      "fpiRating": -15.085,
+      "fpiRating": -15.097,
       "rank": 121,
-      "fpiRank": 121,
-      "rankDifferenceVsFPI": 0
+      "fpiRank": 119,
+      "rankDifferenceVsFPI": -2
     },
     {
       "team": "Bowling Green",
@@ -2099,7 +2099,7 @@
       "scoringMarginPerGame": -9.833,
       "rating": -14.624,
       "priorRating": -4.595,
-      "fpiRating": -18.154,
+      "fpiRating": -18.101,
       "rank": 122,
       "fpiRank": 129,
       "rankDifferenceVsFPI": 7
@@ -2116,10 +2116,10 @@
       "scoringMarginPerGame": -8.333,
       "rating": -14.714,
       "priorRating": -3.36,
-      "fpiRating": -15.049,
+      "fpiRating": -15.187,
       "rank": 123,
-      "fpiRank": 120,
-      "rankDifferenceVsFPI": -3
+      "fpiRank": 121,
+      "rankDifferenceVsFPI": -2
     },
     {
       "team": "Massachusetts",
@@ -2133,10 +2133,10 @@
       "scoringMarginPerGame": 1.833,
       "rating": -14.959,
       "priorRating": -6.473,
-      "fpiRating": -16.449,
+      "fpiRating": -16.281,
       "rank": 124,
-      "fpiRank": 126,
-      "rankDifferenceVsFPI": 2
+      "fpiRank": 125,
+      "rankDifferenceVsFPI": 1
     },
     {
       "team": "Missouri State",
@@ -2150,10 +2150,10 @@
       "scoringMarginPerGame": -6.417,
       "rating": -14.961,
       "priorRating": -5.411,
-      "fpiRating": -16.376,
+      "fpiRating": -16.362,
       "rank": 125,
-      "fpiRank": 125,
-      "rankDifferenceVsFPI": 0
+      "fpiRank": 126,
+      "rankDifferenceVsFPI": 1
     },
     {
       "team": "Southern Miss",
@@ -2167,7 +2167,7 @@
       "scoringMarginPerGame": -7.0,
       "rating": -16.614,
       "priorRating": -3.075,
-      "fpiRating": -14.875,
+      "fpiRating": -14.938,
       "rank": 126,
       "fpiRank": 118,
       "rankDifferenceVsFPI": -8
@@ -2184,7 +2184,7 @@
       "scoringMarginPerGame": -5.75,
       "rating": -16.909,
       "priorRating": -4.049,
-      "fpiRating": -17.878,
+      "fpiRating": -17.849,
       "rank": 127,
       "fpiRank": 128,
       "rankDifferenceVsFPI": 1
@@ -2201,7 +2201,7 @@
       "scoringMarginPerGame": -16.583,
       "rating": -17.28,
       "priorRating": -4.221,
-      "fpiRating": -20.563,
+      "fpiRating": -20.782,
       "rank": 128,
       "fpiRank": 130,
       "rankDifferenceVsFPI": 2
@@ -2218,7 +2218,7 @@
       "scoringMarginPerGame": -6.5,
       "rating": -17.341,
       "priorRating": -9.379,
-      "fpiRating": -17.173,
+      "fpiRating": -17.164,
       "rank": 129,
       "fpiRank": 127,
       "rankDifferenceVsFPI": -2
@@ -2235,7 +2235,7 @@
       "scoringMarginPerGame": -11.833,
       "rating": -17.91,
       "priorRating": -4.792,
-      "fpiRating": -21.106,
+      "fpiRating": -21.066,
       "rank": 130,
       "fpiRank": 132,
       "rankDifferenceVsFPI": 2
@@ -2252,7 +2252,7 @@
       "scoringMarginPerGame": -9.583,
       "rating": -17.949,
       "priorRating": -5.662,
-      "fpiRating": -15.996,
+      "fpiRating": -15.93,
       "rank": 131,
       "fpiRank": 124,
       "rankDifferenceVsFPI": -7
@@ -2269,7 +2269,7 @@
       "scoringMarginPerGame": -16.833,
       "rating": -19.047,
       "priorRating": -6.002,
-      "fpiRating": -20.861,
+      "fpiRating": -20.783,
       "rank": 132,
       "fpiRank": 131,
       "rankDifferenceVsFPI": -1
@@ -2286,7 +2286,7 @@
       "scoringMarginPerGame": -13.667,
       "rating": -20.16,
       "priorRating": -7.38,
-      "fpiRating": -23.565,
+      "fpiRating": -23.879,
       "rank": 133,
       "fpiRank": 135,
       "rankDifferenceVsFPI": 2
@@ -2303,7 +2303,7 @@
       "scoringMarginPerGame": -14.417,
       "rating": -21.04,
       "priorRating": -6.611,
-      "fpiRating": -24.445,
+      "fpiRating": -24.442,
       "rank": 134,
       "fpiRank": 136,
       "rankDifferenceVsFPI": 2
@@ -2320,7 +2320,7 @@
       "scoringMarginPerGame": -10.333,
       "rating": -21.636,
       "priorRating": -5.209,
-      "fpiRating": -22.244,
+      "fpiRating": -22.226,
       "rank": 135,
       "fpiRank": 133,
       "rankDifferenceVsFPI": -2
@@ -2337,7 +2337,7 @@
       "scoringMarginPerGame": -20.833,
       "rating": -22.685,
       "priorRating": -3.822,
-      "fpiRating": -26.718,
+      "fpiRating": -26.647,
       "rank": 136,
       "fpiRank": 137,
       "rankDifferenceVsFPI": 1
@@ -2354,7 +2354,7 @@
       "scoringMarginPerGame": -12.75,
       "rating": -22.843,
       "priorRating": -5.547,
-      "fpiRating": -22.808,
+      "fpiRating": -22.786,
       "rank": 137,
       "fpiRank": 134,
       "rankDifferenceVsFPI": -3
@@ -2371,7 +2371,7 @@
       "scoringMarginPerGame": -12.25,
       "rating": -25.454,
       "priorRating": -4.901,
-      "fpiRating": -28.186,
+      "fpiRating": -28.031,
       "rank": 138,
       "fpiRank": 138,
       "rankDifferenceVsFPI": 0
